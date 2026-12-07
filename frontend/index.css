@@ -7,18 +7,29 @@
     margin-left: auto;
     margin-right: auto;
     background-color:powderblue;
-
-
-
 }
 #card img{
     width: 100%;
-   
-
 }
 #card button{
     width:70%;
     border-radius: 10px;
     padding: 4px;
     margin-bottom: 5px;
+}
+#navbar{
+    border-style: solid;
+    text-align: center;
+    background-color: darkgoldenrod;
+    margin-bottom:2%;
+    padding: 10px;
+}
+#navbar a{
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+body{
+    margin:0px;
+
 }
